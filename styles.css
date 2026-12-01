@@ -545,6 +545,8 @@ footer h2 {
 }
 
 .project-card {
+  display: flex;
+  flex-direction: column;
   min-width: 0;
   border: 1px solid var(--line);
   background: var(--surface);
@@ -561,6 +563,7 @@ footer h2 {
 
 .project-visual {
   position: relative;
+  flex-shrink: 0;
   height: 280px;
   overflow: hidden;
   border-bottom: 1px solid var(--line);
@@ -571,25 +574,7 @@ footer h2 {
 .project-visual::after {
   position: absolute;
   content: "";
-}
-
-.project-visual::before {
-  inset: 0;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
-  background-size: 28px 28px;
-  mask-image: linear-gradient(90deg, transparent, black 20% 80%, transparent);
-}
-
-.project-visual::after {
-  top: 50%;
-  left: 50%;
-  width: 190px;
-  height: 190px;
-  border: 1px solid #3d4448;
-  border-radius: 50%;
-  transform: translate(-50%, -50%);
+  pointer-events: none;
 }
 
 .visual-peso {
@@ -602,26 +587,99 @@ footer h2 {
     linear-gradient(72deg, transparent 53%, #777d80 53.3% 53.8%, transparent 54.1%);
 }
 
+.visual-scribbler {
+  background-color: #101314;
+  background-image:
+    linear-gradient(90deg, transparent 30%, #343b3e 30.3% 30.7%, transparent 31% 69%, #343b3e 69.3% 69.7%, transparent 70%),
+    linear-gradient(0deg, transparent 13%, #343b3e 13.3% 13.7%, transparent 14% 86%, #343b3e 86.3% 86.7%, transparent 87%),
+    linear-gradient(90deg, transparent 37%, rgba(255, 90, 31, 0.58) 37.3% 37.7%, transparent 38%),
+    repeating-linear-gradient(0deg, transparent 0 22px, rgba(180, 187, 187, 0.22) 23px 24px);
+}
+
+.visual-homerun {
+  background-image:
+    repeating-linear-gradient(90deg, transparent 0 42px, rgba(180, 187, 187, 0.045) 43px 44px),
+    linear-gradient(180deg, #101415 0 34%, #131a17 34% 100%);
+}
+
+.visual-homerun::before {
+  top: 14%;
+  left: 50%;
+  width: 148px;
+  height: 148px;
+  border: 1px solid #51595a;
+  border-radius: 2px;
+  background:
+    linear-gradient(135deg, transparent 49.4%, #51595a 49.7% 50.3%, transparent 50.6%),
+    linear-gradient(45deg, transparent 49.4%, #51595a 49.7% 50.3%, transparent 50.6%);
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.visual-homerun::after {
+  top: 25%;
+  left: 56%;
+  width: 9px;
+  height: 9px;
+  border: 1px solid #ebece7;
+  border-radius: 50%;
+  background: var(--orange);
+  box-shadow: 70px 25px 0 -3px #ebece7;
+}
+
+.visual-jumpshot {
+  background-image:
+    linear-gradient(0deg, transparent 15%, #41494b 15.3% 15.7%, transparent 16%),
+    linear-gradient(90deg, transparent 9%, #343b3e 9.3% 9.7%, transparent 10% 90%, #343b3e 90.3% 90.7%, transparent 91%),
+    radial-gradient(ellipse at 82% 118%, transparent 0 44%, rgba(255, 90, 31, 0.56) 44.3% 44.7%, transparent 45%);
+}
+
+.visual-jumpshot::before {
+  top: 23%;
+  right: 15%;
+  width: 42px;
+  height: 29px;
+  border-top: 3px solid #8a9293;
+  border-right: 2px solid #8a9293;
+  background: linear-gradient(var(--orange), var(--orange)) 0 28px / 33px 2px no-repeat;
+}
+
+.visual-jumpshot::after {
+  top: 49%;
+  left: 48%;
+  width: 22px;
+  height: 22px;
+  border: 2px solid #d66b35;
+  border-radius: 50%;
+  background: linear-gradient(90deg, transparent 47%, #d66b35 48% 52%, transparent 53%), linear-gradient(0deg, transparent 47%, #d66b35 48% 52%, transparent 53%);
+}
+
 .visual-threads {
   background-image:
-    repeating-linear-gradient(0deg, transparent 0 30px, rgba(255, 255, 255, 0.06) 31px 32px),
-    linear-gradient(
-      90deg,
-      transparent 22%,
-      #565d60 22.3% 22.8%,
-      transparent 23.1% 48%,
-      #ff5a1f 48.3% 48.8%,
-      transparent 49.1% 74%,
-      #565d60 74.3% 74.8%,
-      transparent 75.1%
-    );
+    linear-gradient(90deg, transparent 12%, #555e60 12.3% 12.7%, transparent 13% 87%, #555e60 87.3% 87.7%, transparent 88%),
+    linear-gradient(0deg, transparent 26%, #555e60 26.3% 26.7%, transparent 27% 73%, #555e60 73.3% 73.7%, transparent 74%),
+    linear-gradient(90deg, transparent 49.5%, var(--orange) 49.8% 50.2%, transparent 50.5%);
+}
+
+.visual-threading {
+  background-image:
+    repeating-linear-gradient(0deg, transparent 0 39px, #343b3e 40px 41px, transparent 42px 78px),
+    linear-gradient(135deg, transparent 0 44%, rgba(255, 90, 31, 0.82) 44.4% 44.8%, transparent 45.2% 54%, #777e80 54.4% 54.8%, transparent 55.2%);
 }
 
 .visual-analytics {
   background-image:
-    linear-gradient(162deg, transparent 0 46%, #777e80 46.4% 47%, transparent 47.4%),
+    linear-gradient(158deg, transparent 0 46%, #777e80 46.4% 47%, transparent 47.4%),
     linear-gradient(170deg, transparent 0 53%, #ff5a1f 53.3% 54%, transparent 54.3%),
-    linear-gradient(155deg, transparent 0 61%, #353b3e 61.3% 62%, transparent 62.3%);
+    linear-gradient(147deg, transparent 0 61%, #353b3e 61.3% 62%, transparent 62.3%);
+}
+
+.visual-analytics::before {
+  left: 17%;
+  bottom: 19%;
+  width: 66%;
+  height: 61%;
+  border-left: 1px solid #50585a;
+  border-bottom: 1px solid #50585a;
 }
 
 .visual-filesystem {
@@ -633,23 +691,50 @@ footer h2 {
 
 .visual-football {
   background-image:
-    radial-gradient(at 58%, #24292b 0 19%, #71787a 19.5% 20%, transparent 20.5%),
-    linear-gradient(90deg, transparent 0 49.7%, #ff5a1f 50% 50.3%, transparent 50.6%),
-    repeating-linear-gradient(90deg, transparent 0 40px, rgba(255, 255, 255, 0.045) 41px 42px);
+    linear-gradient(0deg, transparent 18%, #4a5254 18.3% 18.7%, transparent 19% 81%, #4a5254 81.3% 81.7%, transparent 82%),
+    repeating-linear-gradient(90deg, transparent 0 71px, rgba(180, 187, 187, 0.2) 72px 74px, transparent 75px 142px),
+    linear-gradient(90deg, transparent 49.7%, rgba(255, 90, 31, 0.66) 50% 50.3%, transparent 50.6%);
+}
+
+.visual-football::after {
+  top: 42%;
+  left: 62%;
+  width: 31px;
+  height: 15px;
+  border: 1px solid #777e80;
+  border-radius: 50%;
+  background: linear-gradient(0deg, transparent 43%, #777e80 45% 55%, transparent 57%);
+  transform: rotate(-28deg);
 }
 
 .visual-housing {
   background-image:
-    linear-gradient(135deg, transparent 0 38%, #4f5659 38.4% 40%, transparent 40.4%),
-    linear-gradient(45deg, transparent 0 47%, #71787a 47.4% 49%, transparent 49.4%),
-    linear-gradient(90deg, transparent 31%, rgba(255, 90, 31, 0.7) 31.4% 31.8%, transparent 32.2% 66%, #3d4447 66.4% 67%, transparent 67.4%);
+    radial-gradient(circle at 27% 70%, #787f80 0 3px, transparent 4px),
+    radial-gradient(circle at 39% 54%, #787f80 0 3px, transparent 4px),
+    radial-gradient(circle at 51% 61%, var(--orange) 0 4px, transparent 5px),
+    radial-gradient(circle at 63% 39%, #787f80 0 3px, transparent 4px),
+    radial-gradient(circle at 74% 47%, #787f80 0 3px, transparent 4px),
+    linear-gradient(0deg, transparent 18%, #424a4c 18.3% 18.7%, transparent 19%);
+}
+
+.visual-housing::before {
+  left: 24%;
+  bottom: 18%;
+  width: 13%;
+  height: 35%;
+  background: #242a2c;
+  box-shadow: 28px -30px 0 #303739, 58px -7px 0 #252b2d, 88px -45px 0 #343b3d, 118px -20px 0 #242a2c;
+  clip-path: polygon(0 25%, 50% 0, 100% 25%, 100% 100%, 0 100%);
 }
 
 .visual-mobile {
   background-image:
-    radial-gradient(circle at 50% 35%, transparent 0 38px, #5e6568 39px 40px, transparent 41px),
-    linear-gradient(90deg, transparent 36%, #343a3d 36.5% 63.5%, transparent 64%),
-    linear-gradient(transparent 72.5%, rgba(255, 90, 31, 0.6) 73% 73.5%, transparent 74%);
+    linear-gradient(130deg, transparent 0 46%, #4e5759 46.3% 46.8%, transparent 47.1%),
+    linear-gradient(48deg, transparent 0 53%, #4e5759 53.3% 53.8%, transparent 54.1%),
+    radial-gradient(circle at 34% 65%, var(--orange) 0 4px, transparent 5px),
+    radial-gradient(circle at 49% 45%, #9ca2a0 0 4px, transparent 5px),
+    radial-gradient(circle at 65% 28%, #9ca2a0 0 4px, transparent 5px),
+    radial-gradient(circle at 75% 58%, #9ca2a0 0 4px, transparent 5px);
 }
 
 .visual-index {
@@ -663,6 +748,7 @@ footer h2 {
 }
 
 .visual-scan {
+  display: none;
   position: absolute;
   top: 52%;
   right: 8%;
@@ -673,6 +759,7 @@ footer h2 {
 }
 
 .visual-cross {
+  display: none;
   position: absolute;
   z-index: 2;
   width: 18px;
@@ -711,6 +798,9 @@ footer h2 {
 }
 
 .project-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
   padding: 26px 28px 30px;
 }
 
@@ -773,8 +863,9 @@ footer h2 {
 
 .project-link {
   display: flex;
-  justify-content: space-between;
-  margin-top: 24px;
+  justify-content: flex-start;
+  gap: 8px;
+  margin-top: auto;
   border-top: 1px solid var(--line);
   color: var(--ink);
   font-family: "Courier New", monospace;
@@ -786,7 +877,7 @@ footer h2 {
 .project-links {
   display: flex;
   gap: 24px;
-  margin-top: 24px;
+  margin-top: auto;
   border-top: 1px solid var(--line);
   padding-top: 16px;
 }
