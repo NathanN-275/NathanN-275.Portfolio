@@ -10,9 +10,9 @@
     <title>Nathan Ngau | Software Engineer</title>
     <link rel="shortcut icon" href="favicon.svg">
     <link rel="icon" href="favicon.svg">
-    <link rel="preload" as="image" href="images/nathan-cv-hero.png">
-    <link rel="stylesheet" href="styles.css?v=20261130-project-artwork">
-    <script defer src="script.js"></script>
+    <link rel="preload" as="image" href="images/nathan-cv-hero.webp" type="image/webp">
+    <link rel="stylesheet" href="styles.css?v=featured-projects">
+    <script defer src="script.js?v=project-filters"></script>
   </head>
   <body>
     <main id="top">
@@ -53,7 +53,7 @@
           </div>
         </div>
         <div class="hero-visual reveal-two" aria-hidden="true">
-          <img src="images/nathan-cv-hero.png" alt="">
+          <img src="images/nathan-cv-hero.webp" alt="" width="1536" height="1024">
           <div class="instrument-readout readout-top">
             <span>FPS&nbsp; 18.0</span>
             <span>POSE&nbsp; HYBRID</span>
@@ -71,41 +71,23 @@
       </section>
 
       <section class="section work-section" id="work" data-observe-section aria-labelledby="work-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow"><span class="crosshair">+</span> Selected work</p>
-            <h2 id="work-title">From low-level systems to shipped products.</h2>
-          </div>
-          <p>
-            I build across the stack: mobile interfaces, authenticated APIs, computer vision,
-            concurrent systems, and applied machine learning.
-          </p>
-        </div>
+        <h2 id="work-title" class="work-heading">Featured projects</h2>
 
-        <div class="filters" aria-label="Filter projects">
-          <button class="selected" type="button" data-filter="all">All<span>11</span></button>
-          <button type="button" data-filter="software">Software<span>05</span></button>
-          <button type="button" data-filter="systems">Systems<span>03</span></button>
-          <button type="button" data-filter="data">Data + ML<span>03</span></button>
-        </div>
-
-        <div class="project-grid" aria-live="polite">
-          <article class="project-card" id="peso" data-category="software">
-            <div class="project-visual visual-peso" aria-hidden="true">
-              <span class="visual-index">01</span>
-              <span class="visual-cross cross-one"></span>
-              <span class="visual-cross cross-two"></span>
-              <span class="visual-scan"></span>
-            </div>
+        <div class="project-grid">
+          <article class="project-card" id="peso">
+            <figure class="project-screenshot">
+              <img src="images/projects/peso-review-preview.png" alt="Peso demo showing a squat video with pose landmarks alongside rep count, depth, and bar path" width="1968" height="1028" loading="lazy">
+              <figcaption>Planned lift review flow</figcaption>
+            </figure>
             <div class="project-content">
               <div class="project-meta"><span>Software</span><span>Active development</span></div>
               <h3>Peso</h3>
               <p class="organization">Computer vision lifting analysis app</p>
               <p class="project-summary">
-                A mobile-first app that turns a squat video into tracked playback, rep summaries,
-                technique cues, and 10+ movement metrics using a full-stack analysis pipeline.
+                Upload a side-view squat video to review pose and bar tracking, rep summaries,
+                and technique feedback in one analysis workflow.
               </p>
-              <p class="impact">64 passing backend tests · video sampled at up to 18 FPS</p>
+              <p class="impact">Analysis jobs persist across app restarts</p>
               <ul class="tool-list" aria-label="Peso tools">
                 <li>React Native</li>
                 <li>TypeScript</li>
@@ -122,23 +104,22 @@
                   View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
                 </a>
               </div>
+              <a class="case-study-jump" href="#peso-case-study">Read the Peso case study</a>
             </div>
           </article>
 
-          <article class="project-card" id="scribbler" data-category="software">
-            <div class="project-visual visual-scribbler" aria-hidden="true">
-              <span class="visual-index">02</span>
-              <span class="visual-cross cross-one"></span>
-              <span class="visual-cross cross-two"></span>
-              <span class="visual-scan"></span>
-            </div>
+          <article class="project-card" id="scribbler">
+            <figure class="project-screenshot">
+              <img src="images/projects/scribbler-notebook-preview.png" alt="Scribbler homepage with drawing tools and handwritten calculus notes on graph paper" width="2596" height="1346" loading="lazy">
+              <figcaption>Notebook preview on the Scribbler homepage</figcaption>
+            </figure>
             <div class="project-content">
               <div class="project-meta"><span>Software</span><span>Browser notebook</span></div>
               <h3>Scribbler</h3>
               <p class="organization">Handwritten notes + study tools</p>
               <p class="project-summary">
-                A browser notebook for organizing handwritten notes, drawing on pages, and turning
-                notes into flashcards or short-answer practice. Notes save locally and can be exported as PDFs.
+                Write and organize handwritten notes, then turn their pages into flashcards or short-answer
+                practice. Notes save in this browser and can be exported as PDFs.
               </p>
               <ul class="tool-list" aria-label="Scribbler tools">
                 <li>Next.js</li>
@@ -155,266 +136,333 @@
                   View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
                 </a>
               </div>
-            </div>
-          </article>
-
-          <article class="project-card" id="homerun-daily-game" data-category="software">
-            <div class="project-visual visual-homerun" aria-hidden="true">
-              <span class="visual-index">03</span>
-              <span class="visual-cross cross-one"></span>
-              <span class="visual-cross cross-two"></span>
-              <span class="visual-scan"></span>
-            </div>
-            <div class="project-content">
-              <div class="project-meta"><span>Software</span><span>Daily game</span></div>
-              <h3>Homerun Daily Game</h3>
-              <p class="organization">A daily baseball game</p>
-              <p class="project-summary">
-                A daily baseball game built around the home run. Open the project on GitHub to explore the game.
-              </p>
-              <ul class="tool-list" aria-label="Homerun Daily Game details">
-                <li>Daily game</li>
-                <li>Baseball</li>
-              </ul>
-              <div class="project-links">
-                <a class="project-link" href="https://nathann-275.github.io/Homerun_DailyGame/" target="_blank" rel="noreferrer">
-                  Play Homerun Daily Game <span class="arrow-icon arrow-external" aria-hidden="true"></span>
-                </a>
-                <a class="project-link" href="https://github.com/NathanN-275/Homerun_DailyGame" target="_blank" rel="noreferrer">
-                  View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" id="jumpshot-daily-game" data-category="software">
-            <div class="project-visual visual-jumpshot" aria-hidden="true">
-              <span class="visual-index">04</span>
-              <span class="visual-cross cross-one"></span>
-              <span class="visual-cross cross-two"></span>
-              <span class="visual-scan"></span>
-            </div>
-            <div class="project-content">
-              <div class="project-meta"><span>Software</span><span>Daily game</span></div>
-              <h3>JumpShot Daily Game</h3>
-              <p class="organization">A daily basketball game</p>
-              <p class="project-summary">
-                A daily basketball game built around the jump shot. Open the project on GitHub to explore the game.
-              </p>
-              <ul class="tool-list" aria-label="JumpShot Daily Game details">
-                <li>Daily game</li>
-                <li>Basketball</li>
-              </ul>
-              <div class="project-links">
-                <a class="project-link" href="https://nathann-275.github.io/JumpShot_DailyGame/" target="_blank" rel="noreferrer">
-                  Play JumpShot Daily Game <span class="arrow-icon arrow-external" aria-hidden="true"></span>
-                </a>
-                <a class="project-link" href="https://github.com/NathanN-275/JumpShot_DailyGame" target="_blank" rel="noreferrer">
-                  View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" id="restaurant-simulation" data-category="systems">
-            <div class="project-visual visual-threads" aria-hidden="true">
-              <span class="visual-index">05</span>
-              <span class="visual-cross cross-one"></span>
-              <span class="visual-cross cross-two"></span>
-              <span class="visual-scan"></span>
-            </div>
-            <div class="project-content">
-              <div class="project-meta"><span>Systems</span><span>Temple University</span></div>
-              <h3>Restaurant Management Simulation</h3>
-              <p class="organization">Interprocess communication in C</p>
-              <p class="project-summary">
-                A multi-process restaurant simulation that coordinates customer orders, kitchen work,
-                and completed meals through structured message passing.
-              </p>
-              <p class="impact">Independent processes · synchronized order lifecycle</p>
-              <ul class="tool-list" aria-label="Restaurant Management Simulation tools">
-                <li>C</li>
-                <li>System V message queues</li>
-                <li>IPC</li>
-                <li>Process coordination</li>
-              </ul>
-              <a class="project-link" href="https://github.com/NathanN-275/OS-Restaurant-System" target="_blank" rel="noreferrer">
-                View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card" id="restaurant-simulation-threads" data-category="systems">
-            <div class="project-visual visual-threading" aria-hidden="true">
-              <span class="visual-index">06</span>
-              <span class="visual-cross cross-one"></span>
-              <span class="visual-cross cross-two"></span>
-              <span class="visual-scan"></span>
-            </div>
-            <div class="project-content">
-              <div class="project-meta"><span>Systems</span><span>Temple University</span></div>
-              <h3>Restaurant System With Threads</h3>
-              <p class="organization">Multithreaded C project</p>
-              <p class="project-summary">
-                A concurrent restaurant simulation coordinating customers, waiters, and kitchen work
-                with producer-consumer queues and carefully managed shared resources.
-              </p>
-              <p class="impact">Thread-safe queues · coordinated concurrent tasks</p>
-              <ul class="tool-list" aria-label="Restaurant System With Threads tools">
-                <li>C</li>
-                <li>POSIX threads</li>
-                <li>Mutexes</li>
-                <li>Condition variables</li>
-                <li>Semaphores</li>
-              </ul>
-              <a class="project-link" href="https://github.com/NathanN-275/OS-Restaurant-System-With-Threads" target="_blank" rel="noreferrer">
-                View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card" id="lifting-stats" data-category="data">
-            <div class="project-visual visual-analytics" aria-hidden="true">
-              <span class="visual-index">07</span>
-              <span class="visual-cross cross-one"></span>
-              <span class="visual-cross cross-two"></span>
-              <span class="visual-scan"></span>
-            </div>
-            <div class="project-content">
-              <div class="project-meta"><span>Data + ML</span><span>Python data project</span></div>
-              <h3>Lifting Stats</h3>
-              <p class="organization">Strength analytics + forecasting</p>
-              <p class="project-summary">
-                A reproducible pipeline that cleans years of workout logs, exposes volume and
-                intensity trends, and forecasts future strength using regression and rolling features.
-              </p>
-              <p class="impact">3+ years · 10,000+ data points · 85% predictive accuracy</p>
-              <ul class="tool-list" aria-label="Lifting Stats tools">
-                <li>Python</li>
-                <li>Pandas</li>
-                <li>scikit-learn</li>
-                <li>Regression</li>
-                <li>Visualization</li>
-              </ul>
-              <a class="project-link" href="https://github.com/NathanN-275/Lifting-stats" target="_blank" rel="noreferrer">
-                View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card" id="virtual-file-system" data-category="systems">
-            <div class="project-visual visual-filesystem" aria-hidden="true">
-              <span class="visual-index">08</span>
-              <span class="visual-cross cross-one"></span>
-              <span class="visual-cross cross-two"></span>
-              <span class="visual-scan"></span>
-            </div>
-            <div class="project-content">
-              <div class="project-meta"><span>Systems</span><span>Temple University</span></div>
-              <h3>Virtual File System</h3>
-              <p class="organization">FAT-style storage implementation</p>
-              <p class="project-summary">
-                A persistent virtual file system with allocation tables, block management, metadata,
-                and core read, write, seek, and delete operations.
-              </p>
-              <p class="impact">64 files · 32 concurrent descriptors · 15% disk-usage improvement</p>
-              <ul class="tool-list" aria-label="Virtual File System tools">
-                <li>C</li>
-                <li>Linux</li>
-                <li>Virtual disk I/O</li>
-                <li>File allocation</li>
-                <li>Persistence</li>
-              </ul>
-              <a class="project-link" href="https://github.com/NathanN-275/OS-File-System" target="_blank" rel="noreferrer">
-                View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card" id="nfl-predictions" data-category="data">
-            <div class="project-visual visual-football" aria-hidden="true">
-              <span class="visual-index">09</span>
-              <span class="visual-cross cross-one"></span>
-              <span class="visual-cross cross-two"></span>
-              <span class="visual-scan"></span>
-            </div>
-            <div class="project-content">
-              <div class="project-meta"><span>Data + ML</span><span>Ongoing ML exploration</span></div>
-              <h3>NFL Stats Predictions</h3>
-              <p class="organization">Weekly player forecasting</p>
-              <p class="project-summary">
-                Machine-learning models that estimate weekly player production from recent usage,
-                rolling performance, and opponent-specific defensive context.
-              </p>
-              <p class="impact">Week-by-week evaluation with Ridge regression baselines</p>
-              <ul class="tool-list" aria-label="NFL Stats Predictions tools">
-                <li>Python</li>
-                <li>nflverse</li>
-                <li>Feature engineering</li>
-                <li>Ridge regression</li>
-              </ul>
-              <a class="project-link" href="https://github.com/NathanN-275/NFL_Stats_Predictions" target="_blank" rel="noreferrer">
-                View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card" id="housing-predictor" data-category="data">
-            <div class="project-visual visual-housing" aria-hidden="true">
-              <span class="visual-index">10</span>
-              <span class="visual-cross cross-one"></span>
-              <span class="visual-cross cross-two"></span>
-              <span class="visual-scan"></span>
-            </div>
-            <div class="project-content">
-              <div class="project-meta"><span>Data + ML</span><span>Machine learning study</span></div>
-              <h3>Philadelphia Housing Predictor</h3>
-              <p class="organization">Real-estate model diagnostics</p>
-              <p class="project-summary">
-                An XGBoost regression study of Philadelphia sale prices that pairs feature analysis
-                with an honest investigation of why a high R² can still hide large prediction errors.
-              </p>
-              <p class="impact">80/20 train-test split · model limitations documented</p>
-              <ul class="tool-list" aria-label="Philadelphia Housing Predictor tools">
-                <li>Python</li>
-                <li>XGBoost</li>
-                <li>Data cleaning</li>
-                <li>Model evaluation</li>
-              </ul>
-              <a class="project-link" href="https://github.com/NathanN-275/Housing_Price_predictor" target="_blank" rel="noreferrer">
-                View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card" id="kliftra" data-category="software">
-            <div class="project-visual visual-mobile" aria-hidden="true">
-              <span class="visual-index">11</span>
-              <span class="visual-cross cross-one"></span>
-              <span class="visual-cross cross-two"></span>
-              <span class="visual-scan"></span>
-            </div>
-            <div class="project-content">
-              <div class="project-meta"><span>Software</span><span>React Native UI</span></div>
-              <h3>Kliftra</h3>
-              <p class="organization">Mobile climbing product concept</p>
-              <p class="project-summary">
-                A mobile interface concept for helping rock climbers plan beta, with a clean authentication
-                flow and scalable component and navigation structure.
-              </p>
-              <p class="impact">Designed for backend auth and product expansion</p>
-              <ul class="tool-list" aria-label="Kliftra tools">
-                <li>React Native</li>
-                <li>TypeScript</li>
-                <li>Expo</li>
-                <li>Mobile UI</li>
-              </ul>
-              <a class="project-link" href="https://github.com/NathanN-275/Kliftra" target="_blank" rel="noreferrer">
-                View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
-              </a>
+              <a class="case-study-jump" href="#scribbler-case-study">Read the Scribbler case study</a>
             </div>
           </article>
         </div>
+
+        <section class="case-studies" id="case-studies" aria-labelledby="case-studies-title">
+          <h2 id="case-studies-title" class="work-heading">Case studies</h2>
+
+          <article class="case-study" id="peso-case-study" aria-labelledby="peso-case-study-title">
+            <div class="case-study-copy">
+              <h3 id="peso-case-study-title">Peso</h3>
+              <p class="case-study-deck">Turn a squat video into a reviewable lift.</p>
+              <dl class="case-study-facts">
+                <div>
+                  <dt>Challenge</dt>
+                  <dd>Make movement analysis easier to understand without motion-capture equipment or a coach beside every set.</dd>
+                </div>
+                <div>
+                  <dt>What I built</dt>
+                  <dd>A side-view analysis pipeline that tracks the lifter and bar path, detects reps, and pairs technique cues with annotated playback.</dd>
+                </div>
+                <div>
+                  <dt>Decision</dt>
+                  <dd>I made analysis a server job so a lifter can close the app and return to the result later.</dd>
+                </div>
+                <div>
+                  <dt>Validation</dt>
+                  <dd>A backend test checks that an uncertain tracking window at the bottom of a squat cannot add a false rep.</dd>
+                </div>
+                <div>
+                  <dt>Outcome</dt>
+                  <dd>Lifters can review and save analyzed side-view squats. Front-view analysis remains in development.</dd>
+                </div>
+              </dl>
+              <a class="case-study-project-link" href="https://github.com/NathanN-275/Peso" target="_blank" rel="noreferrer">
+                Explore the Peso repository <span class="arrow-icon arrow-external" aria-hidden="true"></span>
+              </a>
+            </div>
+            <div class="case-study-visual">
+              <p class="case-study-visual-label">Analysis path</p>
+              <ol class="case-study-flow" aria-label="Peso analysis workflow">
+                <li>
+                  <span>01</span>
+                  <strong>Video</strong>
+                  <small>Record or upload a side-view squat</small>
+                </li>
+                <li>
+                  <span>02</span>
+                  <strong>Tracking</strong>
+                  <small>Follow body landmarks and bar path</small>
+                </li>
+                <li>
+                  <span>03</span>
+                  <strong>Review</strong>
+                  <small>Inspect overlays, reps, and cues</small>
+                </li>
+              </ol>
+              <p class="case-study-visual-note">The analysis stays tied to the video, so feedback can be checked against the movement it describes.</p>
+            </div>
+          </article>
+
+          <article class="case-study case-study-reverse" id="scribbler-case-study" aria-labelledby="scribbler-case-study-title">
+            <div class="case-study-copy">
+              <h3 id="scribbler-case-study-title">Scribbler</h3>
+              <p class="case-study-deck">Move from handwritten notes to active practice.</p>
+              <dl class="case-study-facts">
+                <div>
+                  <dt>Challenge</dt>
+                  <dd>Keep note-taking, organizing class material, and reviewing it in one browser workspace.</dd>
+                </div>
+                <div>
+                  <dt>What I built</dt>
+                  <dd>A searchable notebook library and drawing canvas with flashcards and short-answer questions linked to the original pages.</dd>
+                </div>
+                <div>
+                  <dt>Decision</dt>
+                  <dd>I used IndexedDB so the notebook can save as you work without requiring an account. Notes stay in that browser profile.</dd>
+                </div>
+                <div>
+                  <dt>Recovery</dt>
+                  <dd>The library can export and restore a backup containing both notes and study material. Readers can also export individual notes as PDFs.</dd>
+                </div>
+              </dl>
+              <a class="case-study-project-link" href="https://scribblernotebook.vercel.app/" target="_blank" rel="noreferrer">
+                Open Scribbler <span class="arrow-icon arrow-external" aria-hidden="true"></span>
+              </a>
+            </div>
+            <div class="case-study-visual">
+              <p class="case-study-visual-label">Study path</p>
+              <ol class="case-study-flow" aria-label="Scribbler study workflow">
+                <li>
+                  <span>01</span>
+                  <strong>Organize</strong>
+                  <small>Find notes in the notebook library</small>
+                </li>
+                <li>
+                  <span>02</span>
+                  <strong>Write</strong>
+                  <small>Annotate and arrange note pages</small>
+                </li>
+                <li>
+                  <span>03</span>
+                  <strong>Practice</strong>
+                  <small>Review flashcards or export a PDF</small>
+                </li>
+              </ol>
+              <p class="case-study-visual-note">The notebook stays local to the browser profile, with backup and restore for portability.</p>
+            </div>
+          </article>
+        </section>
+
+        <section class="project-archive" id="more-projects" aria-labelledby="more-projects-title">
+          <h2 id="more-projects-title" class="work-heading">More projects</h2>
+
+          <div class="filters" role="group" aria-label="Filter more projects">
+            <button type="button" data-filter="all" aria-controls="project-directory" aria-pressed="true">All<span>9</span></button>
+            <button type="button" data-filter="software" aria-controls="project-directory" aria-pressed="false">Software<span>3</span></button>
+            <button type="button" data-filter="systems" aria-controls="project-directory" aria-pressed="false">Systems<span>3</span></button>
+            <button type="button" data-filter="data" aria-controls="project-directory" aria-pressed="false">Data + ML<span>3</span></button>
+          </div>
+          <p class="visually-hidden" id="project-filter-status" role="status">Showing all 9 projects.</p>
+
+          <div class="project-grid" id="project-directory">
+            <article class="project-card" id="homerun-daily-game" data-category="software">
+              <div class="project-content">
+                <div class="project-meta"><span>Software</span><span>Daily game</span></div>
+                <h3>Homerun Daily Game</h3>
+                <p class="organization">A daily baseball game</p>
+                <p class="project-summary">
+                  A daily baseball game built around the home run. Open the project on GitHub to explore the game.
+                </p>
+                <ul class="tool-list" aria-label="Homerun Daily Game details">
+                  <li>Daily game</li>
+                  <li>Baseball</li>
+                </ul>
+                <div class="project-links">
+                  <a class="project-link" href="https://nathann-275.github.io/Homerun_DailyGame/" target="_blank" rel="noreferrer">
+                    Play Homerun Daily Game <span class="arrow-icon arrow-external" aria-hidden="true"></span>
+                  </a>
+                  <a class="project-link" href="https://github.com/NathanN-275/Homerun_DailyGame" target="_blank" rel="noreferrer">
+                    View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" id="jumpshot-daily-game" data-category="software">
+              <div class="project-content">
+                <div class="project-meta"><span>Software</span><span>Daily game</span></div>
+                <h3>JumpShot Daily Game</h3>
+                <p class="organization">A daily basketball game</p>
+                <p class="project-summary">
+                  A daily basketball game built around the jump shot. Open the project on GitHub to explore the game.
+                </p>
+                <ul class="tool-list" aria-label="JumpShot Daily Game details">
+                  <li>Daily game</li>
+                  <li>Basketball</li>
+                </ul>
+                <div class="project-links">
+                  <a class="project-link" href="https://nathann-275.github.io/JumpShot_DailyGame/" target="_blank" rel="noreferrer">
+                    Play JumpShot Daily Game <span class="arrow-icon arrow-external" aria-hidden="true"></span>
+                  </a>
+                  <a class="project-link" href="https://github.com/NathanN-275/JumpShot_DailyGame" target="_blank" rel="noreferrer">
+                    View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" id="restaurant-simulation" data-category="systems">
+              <div class="project-content">
+                <div class="project-meta"><span>Systems</span><span>Temple University</span></div>
+                <h3>Restaurant Management Simulation</h3>
+                <p class="organization">Interprocess communication in C</p>
+                <p class="project-summary">
+                  A multi-process restaurant simulation that coordinates customer orders, kitchen work,
+                  and completed meals through structured message passing.
+                </p>
+                <p class="impact">Independent processes · synchronized order lifecycle</p>
+                <ul class="tool-list" aria-label="Restaurant Management Simulation tools">
+                  <li>C</li>
+                  <li>System V message queues</li>
+                  <li>IPC</li>
+                  <li>Process coordination</li>
+                </ul>
+                <a class="project-link" href="https://github.com/NathanN-275/OS-Restaurant-System" target="_blank" rel="noreferrer">
+                  View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card" id="restaurant-simulation-threads" data-category="systems">
+              <div class="project-content">
+                <div class="project-meta"><span>Systems</span><span>Temple University</span></div>
+                <h3>Restaurant System With Threads</h3>
+                <p class="organization">Multithreaded C project</p>
+                <p class="project-summary">
+                  A concurrent restaurant simulation coordinating customers, waiters, and kitchen work
+                  with producer-consumer queues and carefully managed shared resources.
+                </p>
+                <p class="impact">Thread-safe queues · coordinated concurrent tasks</p>
+                <ul class="tool-list" aria-label="Restaurant System With Threads tools">
+                  <li>C</li>
+                  <li>POSIX threads</li>
+                  <li>Mutexes</li>
+                  <li>Condition variables</li>
+                  <li>Semaphores</li>
+                </ul>
+                <a class="project-link" href="https://github.com/NathanN-275/OS-Restaurant-System-With-Threads" target="_blank" rel="noreferrer">
+                  View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card" id="lifting-stats" data-category="data">
+              <div class="project-content">
+                <div class="project-meta"><span>Data + ML</span><span>Python data project</span></div>
+                <h3>Lifting Stats</h3>
+                <p class="organization">Strength analytics + forecasting</p>
+                <p class="project-summary">
+                  A pipeline that summarizes workout logs by exercise and forecasts estimated one-rep max
+                  from recent strength and training volume.
+                </p>
+                <p class="impact">19.31 lb mean absolute error for estimated one-rep max in the next recorded week, on a time-ordered holdout</p>
+                <ul class="tool-list" aria-label="Lifting Stats tools">
+                  <li>Python</li>
+                  <li>Pandas</li>
+                  <li>scikit-learn</li>
+                  <li>Regression</li>
+                  <li>Visualization</li>
+                </ul>
+                <a class="project-link" href="https://github.com/NathanN-275/Lifting-stats/blob/main/stats.ipynb" target="_blank" rel="noreferrer">
+                  View forecasting notebook <span class="arrow-icon arrow-external" aria-hidden="true"></span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card" id="virtual-file-system" data-category="systems">
+              <div class="project-content">
+                <div class="project-meta"><span>Systems</span><span>Temple University</span></div>
+                <h3>Virtual File System</h3>
+                <p class="organization">FAT-style storage implementation</p>
+                <p class="project-summary">
+                  A persistent virtual file system with allocation tables, block management, metadata,
+                  and core read, write, seek, and delete operations.
+                </p>
+                <p class="impact">32 MiB disk image · up to 64 files and 32 open descriptors</p>
+                <ul class="tool-list" aria-label="Virtual File System tools">
+                  <li>C</li>
+                  <li>Linux</li>
+                  <li>Virtual disk I/O</li>
+                  <li>File allocation</li>
+                  <li>Persistence</li>
+                </ul>
+                <a class="project-link" href="https://github.com/NathanN-275/OS-File-System" target="_blank" rel="noreferrer">
+                  View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card" id="nfl-predictions" data-category="data">
+              <div class="project-content">
+                <div class="project-meta"><span>Data + ML</span><span>Ongoing ML exploration</span></div>
+                <h3>NFL Stats Predictions</h3>
+                <p class="organization">Weekly player forecasting</p>
+                <p class="project-summary">
+                  Machine-learning models that estimate weekly player production from recent usage,
+                  rolling performance, and opponent-specific defensive context.
+                </p>
+                <p class="impact">Week-by-week evaluation with Ridge regression baselines</p>
+                <ul class="tool-list" aria-label="NFL Stats Predictions tools">
+                  <li>Python</li>
+                  <li>nflverse</li>
+                  <li>Feature engineering</li>
+                  <li>Ridge regression</li>
+                </ul>
+                <a class="project-link" href="https://github.com/NathanN-275/NFL_Stats_Predictions" target="_blank" rel="noreferrer">
+                  View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card" id="housing-predictor" data-category="data">
+              <div class="project-content">
+                <div class="project-meta"><span>Data + ML</span><span>Machine learning study</span></div>
+                <h3>Philadelphia Housing Predictor</h3>
+                <p class="organization">Real-estate model diagnostics</p>
+                <p class="project-summary">
+                  An XGBoost regression study of Philadelphia sale prices that pairs feature analysis
+                  with an honest investigation of why a high R² can still hide large prediction errors.
+                </p>
+                <p class="impact">80/20 train-test split · model limitations documented</p>
+                <ul class="tool-list" aria-label="Philadelphia Housing Predictor tools">
+                  <li>Python</li>
+                  <li>XGBoost</li>
+                  <li>Data cleaning</li>
+                  <li>Model evaluation</li>
+                </ul>
+                <a class="project-link" href="https://github.com/NathanN-275/Housing_Price_predictor" target="_blank" rel="noreferrer">
+                  View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card" id="kliftra" data-category="software">
+              <div class="project-content">
+                <div class="project-meta"><span>Software</span><span>React Native UI</span></div>
+                <h3>Kliftra</h3>
+                <p class="organization">Mobile climbing product concept</p>
+                <p class="project-summary">
+                  A mobile interface concept for helping rock climbers plan beta, with a clean authentication
+                  flow and scalable component and navigation structure.
+                </p>
+                <p class="impact">Designed for backend auth and product expansion</p>
+                <ul class="tool-list" aria-label="Kliftra tools">
+                  <li>React Native</li>
+                  <li>TypeScript</li>
+                  <li>Expo</li>
+                  <li>Mobile UI</li>
+                </ul>
+                <a class="project-link" href="https://github.com/NathanN-275/Kliftra" target="_blank" rel="noreferrer">
+                  View on GitHub <span class="arrow-icon arrow-external" aria-hidden="true"></span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
       </section>
 
       <section class="section profile-section" id="about" data-observe-section aria-labelledby="about-title">

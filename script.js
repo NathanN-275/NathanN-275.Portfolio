@@ -1,7 +1,8 @@
 const navLinks = Array.from(document.querySelectorAll("[data-section]"));
 const sections = Array.from(document.querySelectorAll("[data-observe-section]"));
 const filterButtons = Array.from(document.querySelectorAll("[data-filter]"));
-const projectCards = Array.from(document.querySelectorAll("[data-category]"));
+const projectCards = Array.from(document.querySelectorAll("#project-directory [data-category]"));
+const filterStatus = document.querySelector("#project-filter-status");
 
 const setActiveLink = (sectionId) => {
   navLinks.forEach((link) => {
@@ -72,10 +73,16 @@ filterButtons.forEach((button) => {
   button.addEventListener("click", () => {
     const filter = button.dataset.filter;
 
-    filterButtons.forEach((item) => item.classList.toggle("selected", item === button));
+    filterButtons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+    let visibleCount = 0;
     projectCards.forEach((card) => {
-      card.hidden = filter !== "all" && card.dataset.category !== filter;
+      const matchesFilter = filter === "all" || card.dataset.category === filter;
+      card.hidden = !matchesFilter;
+      if (matchesFilter) visibleCount += 1;
     });
+    filterStatus.textContent = filter === "all"
+      ? `Showing all ${visibleCount} projects.`
+      : `Showing ${visibleCount} of ${projectCards.length} projects.`;
   });
 });
 
